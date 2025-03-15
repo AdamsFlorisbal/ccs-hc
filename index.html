@@ -2,112 +2,78 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Adams</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400&display=swap"
-        rel="stylesheet">
-    <script src="https://kit.fontawesome.com/749c22f311.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="src/style.css">
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adams Florisbal | Portfólio</title>
+  <script src="https://kit.fontawesome.com/749c22f311.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="src/style.css" />
 </head>
 
-<body>
-    <header>
-        <div class="logo">
-            <img src="src/logo.png" alt="Logo">
+<body class="bg-gray-900 text-white font-sans">
+  <!-- Header -->
+  <header class="flex justify-between items-center p-6 bg-gray-800 shadow-lg">
+    <div class="logo">
+      <img src="src/logo.png" alt="Logo" class="w-16 h-16" />
+    </div>
+    <nav>
+      <ul class="flex space-x-8 text-lg">
+        <li>
+          <a href="https://www.linkedin.com/in/adams-florisbal/" target="_blank"
+            class="hover:text-blue-400 transition duration-300">LinkedIn</a>
+        </li>
+        <li>
+          <a href="https://github.com/AdamsFlorisbal" target="_blank"
+            class="hover:text-blue-400 transition duration-300">Portfólio</a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1puO0s4XTOhfIeF_nuxh7Wsw9C1wN32L1/view?usp=sharing" target="_blank"
+            class="hover:text-blue-400 transition duration-300">Currículo</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="max-w-4xl mx-auto mt-10 p-6 bg-gray-800 rounded-xl shadow-md">
+    <section>
+      <h1 class="text-5xl font-bold">Adams Florisbal</h1>
+      <h5 class="text-xl text-blue-400 mt-2">Front-End Developer</h5>
+      <p class="mt-4 leading-relaxed">
+        Sou um apaixonado por tecnologia, graduado em Jogos Digitais, tive a oportunidade de participar do Programa de
+        Treinamento Hiring Coders onde me encontrei como desenvolvedor Front-End...
+      </p>
+    </section>
+
+    <!-- Projetos -->
+    <section class="mt-12">
+      <h2 class="text-3xl font-bold mb-4">Projetos Pessoais</h2>
+      <div class="space-y-8">
+        <div class="bg-gray-700 p-6 rounded-lg shadow-md">
+          <video id="video" class="w-full rounded-lg" src="/src/video/naruto.mp4" controls></video>
+          <h3 class="text-2xl font-bold mt-4">Fases Do Naruto</h3>
+          <p class="mt-2 text-gray-300">
+            Este projeto foi desenvolvido com base na live code feita pela Digital Innovation One Inc...
+          </p>
         </div>
-        <ul>
-            <li>
-                <a target="_blank" href="https://www.linkedin.com/in/adams-florisbal/">Linkedin</a>
-            </li>
-            <li>
-                <a target="_blank" href="https://github.com/AdamsFlorisbal">Portifolio</a>
+      </div>
+    </section>
 
-            </li>
-            <li>
-                <a target="_blank"
-                    href="https://drive.google.com/file/d/1puO0s4XTOhfIeF_nuxh7Wsw9C1wN32L1/view?usp=sharing">Currículo</a>
-            </li>
-        </ul>
-    </header>
-    <main>
-        <section class="container">
-            <div class="name">
-                <h1>Adams Florisbal</h1>
-                <h5>Front-End Developer</h5>
-                <div class="presentation">
-                    <p>
-                        Sou um apaixonado por tecnologia, graduado em Jogos Digitais, tive a oportunidade
-                        de participar do Programa de Treinamento Hiring Coders onde me encontrei como desenvolvedor
-                        Front-End, desde então venho estudando
-                        e aprimorando meu conhecimento em HTML, CSS, JavaScript, React, TypeScript e VTEX IO.
-                    </p>
-                    <p>
-                        Estou sempre ligado nas novidades relacionadas às tecnologias e como elas se comportam no
-                        mercado.
-                        Assim como a maioria dos
-                        profissionais de TI sou autodidata, aprendo rápido, vou atrás das informações e de como
-                        resolver um determinado problema.
-                    </p>
+    <!-- Contato -->
+    <section class="mt-12">
+      <h2 class="text-2xl font-bold mb-4">Entre em Contato</h2>
+      <form action="#" class="flex space-x-2">
+        <input type="text" placeholder="Seu melhor email" class="flex-1 p-3 rounded-lg bg-gray-700 border border-gray-600 outline-none" />
+        <button type="submit"
+          class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg transition duration-300">
+          Enviar
+        </button>
+      </form>
+    </section>
+  </main>
 
-                </div>
-            </div>
-    </main>
-    <main>
-        <div>
-            <h3>Projetos pessoais</h3>
-            <div onclick="displayAbout()" id="arrow">
-                <i id="animation" class="fa-solid fa-arrow-down"></i>
-            </div>
-            <div style="display: none;" id="about">
-                <section>
-                    <div class="grid-content">                        
-                        <div>
-                            <video class="project-video" id="video" src="/src/video/naruto.mp4" width="350"></video>
-                            <div class="project-control-video">
-                                <button onclick="playPause()">Play/Pause</button>
-                                <button onclick="makeBig()">Big</button>
-                                <button onclick="makeNormal()">Normal</button>
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <div class="project-title">
-                                <h1>Fases Do Naruto</h1>
-                            </div>
-                            <div class="project-text">
-                            Este projeto foi desenvolvido com base na live code feita pela Digital Innovation One Inc.
-                            Na live code foi feito um site com transições, animações e efeitos, através das ferramentas
-                            HTML,
-                            CSS e JavaScript, algumas das abordagens de posicionamento de elementos mais utilizadas
-                            quando se
-                            trata de responsividade utilizando a metodologia BEM. no decorrer dos meus estudos, com o
-                            propósito
-                            de aumentar meus conhecimentos com a tecnologia.
-                            </div>
-                        </div>
-                    </div>
-
-                </section>
-            </div>
-        </div>
-        <!-- <div class="form">
-            <p>Deixe seu contato</p>
-            <form action="">
-                <input type="text" placeholder="Seu melhor email :D">
-                <button>Enviar!</button>
-            </form>
-
-        </div> -->
-
-        </section>
-    </main>
-
-    <script src="src/script.js"></script>
+  <script src="src/script.js"></script>
 </body>
-
 
 </html>
