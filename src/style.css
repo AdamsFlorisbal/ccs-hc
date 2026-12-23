@@ -1,24 +1,42 @@
-body {
-    font-family: 'Inter', sans-serif;
-  }
-  
-  a {
-    transition: color 0.3s ease;
-  }
-  
-  header img {
-    transition: transform 0.3s ease;
-  }
-  
-  header img:hover {
-    transform: scale(1.1);
-  }
-  
-  form input:focus {
-    border-color: #60a5fa;
-  }
-  
-  video {
-    outline: none;
-  }
-  
+:root { --fundo:#0d1117; --cartao:#161b22; --borda:#30363d; --texto:#e6edf3; --suave:#9da7b3; --azul:#4a88f7; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--fundo); color: var(--texto); font: 1rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--azul); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--azul); outline-offset: 3px; }
+
+.topo, main, footer { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+.topo { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; padding-top: 20px; }
+.topo nav { display: flex; gap: 24px; }
+.topo a { color: var(--texto); }
+.marca { font-weight: 700; }
+
+section { padding-top: 72px; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.15; }
+h2 { font-size: 1.75rem; margin-bottom: 20px; }
+.cargo { color: var(--azul); font-size: 1.25rem; margin: 4px 0 12px; }
+
+.apresentacao { display: flex; align-items: center; gap: 40px; }
+.apresentacao img { border-radius: 50%; flex-shrink: 0; }
+.botoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.botao { display: inline-block; background: #1f63d6; color: #fff; padding: 10px 20px; border-radius: 8px; font-weight: 600; }
+.botao.secundario { background: transparent; border: 1px solid var(--borda); color: var(--texto); }
+
+.grade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+article { display: flex; flex-direction: column; gap: 8px; background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 24px; }
+article a { margin-top: auto; }
+.largo { grid-column: 1 / -1; }
+video { width: 100%; border-radius: 8px; }
+.tags { color: var(--suave); font-size: .875rem; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+.chips li { border: 1px solid var(--borda); border-radius: 999px; padding: 6px 16px; }
+#contato p { margin-bottom: 16px; }
+footer { color: var(--suave); border-top: 1px solid var(--borda); margin-top: 72px; padding-top: 20px; padding-bottom: 32px; }
+
+@media (max-width: 640px) {
+  .apresentacao { flex-direction: column; text-align: center; }
+  .botoes { justify-content: center; }
+  .grade { grid-template-columns: 1fr; }
+}
