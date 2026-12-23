@@ -5,83 +5,118 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Adams Florisbal | Desenvolvedor Fullstack</title>
   <meta name="description" content="Portfólio de Adams Florisbal: sites, aplicações web, extensões de navegador e jogos.">
+  <meta name="theme-color" content="#0a0f1c">
   <link rel="icon" href="src/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..600&display=swap">
   <link rel="stylesheet" href="src/style.css">
+  <script type="module" src="src/atividade.js"></script>
 </head>
 <body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
   <header class="topo">
-    <a class="marca" href="#">Adams Florisbal</a>
-    <nav>
-      <a href="#projetos">Projetos</a>
-      <a href="#tecnologias">Tecnologias</a>
-      <a href="#contato">Contato</a>
-    </nav>
+    <div class="faixa">
+      <a class="marca" href="#">Adams <span>Florisbal</span></a>
+      <nav aria-label="Seções">
+        <a href="#atividade">Commits</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="apresentacao">
-      <img src="src/logo.png" alt="Foto de Adams Florisbal" width="220" height="220">
+  <main id="conteudo" class="faixa">
+    <section class="abertura">
       <div>
-        <h1>Adams Florisbal</h1>
         <p class="cargo">Desenvolvedor Fullstack</p>
-        <p>Formado em Jogos Digitais, comecei no front-end pelo programa Hiring Coders. Hoje construo sites, aplicações web, extensões de navegador e jogos.</p>
+        <h1>Sites, extensões e jogos, do código ao ar.</h1>
+        <p class="resumo">Sou o Adams. Formado em Jogos Digitais, comecei no front-end pelo programa Hiring Coders e hoje trabalho com aplicações web de ponta a ponta.</p>
         <p class="botoes">
           <a class="botao" href="https://drive.google.com/file/d/1puO0s4XTOhfIeF_nuxh7Wsw9C1wN32L1/view?usp=sharing" target="_blank" rel="noopener">Ver currículo</a>
-          <a class="botao secundario" href="https://github.com/AdamsFlorisbal" target="_blank" rel="noopener">GitHub</a>
+          <a class="botao vazado" href="https://github.com/AdamsFlorisbal" target="_blank" rel="noopener">GitHub</a>
         </p>
       </div>
+      <img src="src/logo.png" alt="Foto de Adams Florisbal" width="300" height="300">
     </section>
 
-    <section id="projetos">
-      <h2>Projetos</h2>
-      <div class="grade">
-        <article>
+    <section id="atividade" class="painel atividade" aria-labelledby="t-atividade" data-estado="carregando">
+      <div class="numeros">
+        <h2 id="t-atividade"><strong id="total">…</strong> <span>contribuições no GitHub nos últimos 12 meses</span></h2>
+        <dl>
+          <div><dt>Dias ativos</dt><dd id="dias-ativos">…</dd></div>
+          <div><dt>Maior sequência</dt><dd id="sequencia">…</dd></div>
+          <div><dt>Commits públicos</dt><dd id="commits-total">…</dd></div>
+        </dl>
+      </div>
+      <div class="rolagem" id="rolagem" tabindex="0" role="group" aria-label="Calendário de contribuições">
+        <div class="meses" id="meses" aria-hidden="true"></div>
+        <div class="grade-dias" id="grade" aria-hidden="true"></div>
+      </div>
+      <div class="rodape-painel">
+        <p id="aviso">Só dados públicos do GitHub.</p>
+        <p class="escala" aria-hidden="true">Menos <i data-n="0"></i><i data-n="1"></i><i data-n="2"></i><i data-n="3"></i><i data-n="4"></i> Mais</p>
+      </div>
+      <details>
+        <summary>Ver contribuições por mês</summary>
+        <table><thead><tr><th scope="col">Mês</th><th scope="col">Contribuições</th></tr></thead><tbody id="tabela"></tbody></table>
+      </details>
+      <p class="falha">Não consegui carregar a atividade agora. <a href="https://github.com/AdamsFlorisbal" target="_blank" rel="noopener">Veja direto no GitHub</a>.</p>
+    </section>
+
+    <div class="dupla" id="dupla">
+      <section aria-labelledby="t-commits">
+        <h2 id="t-commits">Últimos commits públicos</h2>
+        <ol class="commits" id="commits"></ol>
+      </section>
+      <section aria-labelledby="t-linguagens">
+        <h2 id="t-linguagens">Linguagens</h2>
+        <p class="nota">Repositórios públicos por linguagem principal</p>
+        <ul class="linguagens" id="linguagens"></ul>
+      </section>
+    </div>
+
+    <section id="projetos" aria-labelledby="t-projetos">
+      <h2 id="t-projetos">Projetos</h2>
+      <div class="mosaico">
+        <a class="projeto grande" href="https://github.com/AdamsFlorisbal/AulasMatem-tica" target="_blank" rel="noopener">
+          <span class="sinal" aria-hidden="true">ax² = b</span>
           <h3>Aulas de Matemática</h3>
-          <p>Site com conteúdo de matemática do 5º ao 9º ano.</p>
-          <p class="tags">Next.js · TypeScript</p>
-          <a href="https://github.com/AdamsFlorisbal/AulasMatem-tica" target="_blank" rel="noopener">Ver código →</a>
-        </article>
-        <article>
+          <p>Site com conteúdo de matemática do 5º ao 9º ano, com calculadoras interativas.</p>
+          <p class="nota">Next.js, TypeScript</p>
+        </a>
+        <a class="projeto" href="https://github.com/AdamsFlorisbal/plugin_block" target="_blank" rel="noopener">
+          <span class="sinal senha" aria-hidden="true">••••••</span>
           <h3>Bloqueio do Navegador</h3>
           <p>Extensão que libera a navegação só com senha.</p>
-          <p class="tags">JavaScript · Manifest V3</p>
-          <a href="https://github.com/AdamsFlorisbal/plugin_block" target="_blank" rel="noopener">Ver código →</a>
-        </article>
-        <article>
+          <p class="nota">JavaScript, Manifest V3</p>
+        </a>
+        <a class="projeto" href="https://github.com/AdamsFlorisbal/Points" target="_blank" rel="noopener">
+          <span class="sinal" aria-hidden="true">+ pontos</span>
           <h3>Credit Points</h3>
           <p>App VTEX IO que mostra pontos para trocar por produtos.</p>
-          <p class="tags">React · VTEX IO</p>
-          <a href="https://github.com/AdamsFlorisbal/Points" target="_blank" rel="noopener">Ver código →</a>
-        </article>
-        <article>
+          <p class="nota">React, VTEX IO</p>
+        </a>
+        <a class="projeto" href="https://github.com/AdamsFlorisbal/GameResgate" target="_blank" rel="noopener">
+          <span class="sinal" aria-hidden="true">♥ ♥ ♥</span>
           <h3>Game Resgate</h3>
-          <p>Jogo de resgate com helicóptero no navegador.</p>
-          <p class="tags">JavaScript · jQuery</p>
-          <a href="https://github.com/AdamsFlorisbal/GameResgate" target="_blank" rel="noopener">Ver código →</a>
-        </article>
-        <article class="largo">
+          <p>Jogo de helicóptero no navegador: três vidas para resgatar e pontuar.</p>
+          <p class="nota">JavaScript, jQuery</p>
+        </a>
+        <article class="projeto com-video">
+          <video src="src/video/naruto.mp4#t=3" controls preload="metadata" aria-label="Demonstração do projeto Fases do Naruto"></video>
           <h3>Fases do Naruto</h3>
           <p>Projeto feito com base em uma live code da Digital Innovation One.</p>
-          <video src="src/video/naruto.mp4" controls preload="metadata"></video>
         </article>
       </div>
     </section>
 
-    <section id="tecnologias">
-      <h2>Tecnologias</h2>
-      <ul class="chips">
-        <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>HTML</li><li>CSS</li>
-        <li>Python</li><li>C#</li><li>PHP</li><li>Godot</li><li>Git</li>
-      </ul>
-    </section>
-
-    <section id="contato">
-      <h2>Contato</h2>
-      <p>Quer conversar sobre uma vaga ou um projeto? Me chame no LinkedIn.</p>
-      <p><a class="botao" href="https://www.linkedin.com/in/adams-florisbal/" target="_blank" rel="noopener">Falar no LinkedIn</a></p>
+    <section id="contato" class="painel contato" aria-labelledby="t-contato">
+      <h2 id="t-contato">Tem uma vaga ou um projeto em mente?</h2>
+      <a class="botao" href="https://www.linkedin.com/in/adams-florisbal/" target="_blank" rel="noopener">Falar no LinkedIn</a>
     </section>
   </main>
 
-  <footer>Adams Florisbal</footer>
+  <div id="dica" role="status" hidden></div>
 </body>
 </html>
